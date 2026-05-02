@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+faiss_index/
+chroma_db/
+
+.DS_Store
+.ipynb_checkpoints/
+
+test_embedding.py
+data/Deep_Learning.pdf
